@@ -1,0 +1,224 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#1a2a3a;background-image:linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800');background-size:cover;background-position:center;background-attachment:fixed;color:white}
+.top-header{display:flex;justify-content:space-between;align-items:center;padding:16px 15px;border-bottom:1px solid rgba(255,255,255,0.2)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-icon{font-size:32px;background:rgba(255,255,255,0.15);padding:8px;border-radius:15px}
+.brand h1{font-size:24px;letter-spacing:2px;font-weight:900}
+.brand p{font-size:12px;letter-spacing:5px;color:#ccc}
+#unitBtn{background:rgba(255,255,255,0.15);color:white;border:1px solid rgba(255,255,255,0.3);padding:10px 16px;border-radius:15px;font-weight:900;font-size:17px}
+.main-container{width:100%;max-width:600px;margin:0 auto;padding:0 15px 20px}
+.hero{padding:25px 0 10px}
+.eyebrow{font-size:12px;letter-spacing:2px;font-weight:900;color:#7ee8c7;line-height:1.4}
+.hero h2{font-size:42px;margin:15px 0;line-height:1.05;font-weight:900}
+.hero h2 span{color:#a8e6a3}
+.hero p{font-size:17px;line-height:1.5;color:#ddd}
+.search-box{display:flex;align-items:center;background:white;border-radius:30px;padding:5px;margin-top:20px;width:100%;overflow:hidden}
+.search-box input{flex:1;min-width:0;padding:12px 8px;border:none;outline:none;font-size:14px;font-weight:bold;color:#111}
+.search-box button{background:#0f3a4d;color:white;border:none;padding:12px 14px;border-radius:25px;font-weight:900;font-size:14px;white-space:nowrap;flex-shrink:0}
+.location-actions{display:flex;flex-wrap:nowrap;gap:12px;margin-top:15px}
+.location-actions button{background:none;border:none;color:white;font-size:14px;font-weight:900;white-space:nowrap;padding:0}
+#updateTime{margin-top:18px;font-size:14px;color:#ccc}
+.weather-card,.sun-card,.advice-card,.information-card,.usar-card,.footer-card{background:rgba(10,25,40,0.92);color:white;border-radius:25px;padding:22px;margin-top:15px}
+.forecast-section{background:rgba(10,25,40,0.92);color:white;border-radius:25px;padding:18px 10px;margin-top:15px}
+.location-title h2{font-size:24px;font-weight:900;line-height:1.3}
+.location-title p{font-size:14px;color:#aaa;margin-top:6px}
+.current-weather{display:flex;align-items:center;gap:20px;margin:20px 0}
+.current-weather span{font-size:65px}
+.current-weather h1{font-size:70px;font-weight:900}
+.current-weather p{font-size:15px;color:#ddd;margin-top:3px;font-weight:bold}
+.min-max{display:flex;gap:25px;border-bottom:1px solid rgba(255,255,255,0.15);padding:12px 0;font-size:15px;font-weight:bold}
+.weather-details{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.weather-detail{display:flex;gap:12px;align-items:center}
+.weather-detail span{font-size:28px}
+.weather-detail p{font-size:13px;color:#aaa}
+.weather-detail h3{font-size:20px;font-weight:900;margin-top:3px;white-space:nowrap}
+.forecast-section h2,.sun-card h2,.advice-card h2,.information-card h2,.usar-card h2{font-size:21px;font-weight:900;margin:8px 0 12px}
+#hourlyForecast{display:flex;gap:12px;overflow:auto;padding-bottom:10px}
+#hourlyForecast .forecast-item{min-width:125px;background:rgba(255,255,255,0.08);padding:20px 14px;border-radius:20px;text-align:center;font-size:16px;font-weight:bold;line-height:1.8}
+#hourlyForecast .forecast-item span{font-size:38px;display:block;margin:8px 0}
+#hourlyForecast .forecast-item strong{font-size:24px;display:block}
+#dailyForecast{display:flex;flex-direction:column}
+#dailyForecast .forecast-item{display:grid;grid-template-columns:95px 45px 1fr 90px;grid-template-rows:auto auto;align-items:center;gap:2px 4px;padding:16px 4px;border-bottom:1px solid rgba(255,255,255,0.15);font-size:14px;font-weight:bold}
+#dailyForecast .forecast-item:last-child{border-bottom:none}
+#dailyForecast .forecast-item .dia{grid-column:1;grid-row:1;font-size:15px;font-weight:900;line-height:1.2}
+#dailyForecast .forecast-item .icone{grid-column:2;grid-row:1;font-size:30px;text-align:center}
+#dailyForecast .forecast-item .desc{grid-column:3;grid-row:1;font-size:15px;font-weight:600;line-height:1.2}
+#dailyForecast .forecast-item .temp{grid-column:4;grid-row:1;font-size:15px;font-weight:900;text-align:right;white-space:nowrap}
+#dailyForecast .forecast-item .chuva{grid-column:2;grid-row:2;font-size:13px;color:#9ecbff;font-weight:700;text-align:center}
+.sun-times{display:flex;justify-content:space-between}
+.sun-times p{font-size:14px;color:#aaa}
+.sun-times h3{font-size:26px;font-weight:900;margin-top:5px}
+#weatherAdvice{background:rgba(255,255,255,0.1);padding:15px;border-radius:12px;font-size:15px;font-weight:bold;line-height:1.6}
+#usarTitulo{background:#ffcc00;color:#111;padding:11px;border-radius:10px;text-align:center;font-weight:900;font-size:16px;margin:10px 0}
+#oQueUsar{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.usar-item{background:rgba(255,255,255,0.12);padding:13px 8px;border-radius:15px;text-align:center}
+.usar-item span{font-size:34px;display:block}
+.usar-item p{font-size:14px;font-weight:900;margin-top:6px;color:white;line-height:1.3}
+.information-card p{font-size:15px;line-height:1.6;color:#ddd;margin-top:8px}
+.footer-card{text-align:left !important;align-items:flex-start !important;display:flex !important;flex-direction:column !important}
+.creator-avatar{width:48px !important;height:48px !important;background:#ffcc00 !important;color:#111 !important;font-size:17px !important;font-weight:900 !important;border-radius:50% !important;display:flex !important;align-items:center !important;justify-content:center !important;margin:0 0 12px 0 !important}
+.criado-por{color:#7ee8c7 !important;font-weight:900 !important;font-size:12px !important;letter-spacing:2px !important;margin:0 0 8px 0 !important;text-align:left !important}
+.footer-card h3{font-size:22px !important;margin:0 0 8px 0 !important;text-align:left !important}
+.footer-texto{width:100% !important;text-align:left !important}
+.footer-texto p{font-size:14px !important;color:#ddd !important;line-height:1.6 !important;margin:3px 0 !important;text-align:left !important}
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.aaj{
+  background:#7ee2ff;
+  color:#0a1a2f;
+  font-weight:900;
+  font-size:18px;
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+/* Aumenta o campo de pesquisa e os botões abaixo dele */
+.search-box {
+  padding: 7px;
+}
+
+.search-box input {
+  font-size: 16px;
+  padding: 14px 12px;
+}
+
+.search-box button {
+  font-size: 16px;
+  padding: 14px 18px;
+}
+
+.location-actions {
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.location-actions button {
+  font-size: 16px;
+}
+
+#updateTime {
+  font-size: 15px;
+}
+
+/* Aumenta o cartão principal do clima */
+.weather-card {
+  padding: 26px 24px;
+}
+
+.location-title h2 {
+  font-size: 28px;
+}
+
+.location-title p {
+  font-size: 16px;
+}
+
+.current-weather span {
+  font-size: 76px;
+}
+
+.current-weather h1 {
+  font-size: 82px;
+}
+
+.current-weather p {
+  font-size: 17px;
+}
+
+.min-max {
+  font-size: 17px;
+  padding: 15px 0;
+}
+
+.weather-details {
+  gap: 22px;
+  margin-top: 22px;
+}
+
+.weather-detail span {
+  font-size: 34px;
+}
+
+.weather-detail p {
+  font-size: 15px;
+}
+
+.weather-detail h3 {
+  font-size: 22px;
+}
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.aaj{
+  background:#7ee2ff;
+  color:#0a1a2f;
+  font-weight:900;
+  font-size:18px;
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+/* Cabeçalho: "Próximos 7 dias" à esquerda e "Previsão diária" à direita */
+.daily-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 8px 0 12px 0;
+}
+
+.daily-header h2 {
+  margin: 0 !important;
+}
+
+.daily-header span {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Layout compacto igual à primeira imagem */
+#dailyForecast .forecast-item {
+  grid-template-columns: 95px 42px 1fr 82px !important;
+  gap: 4px 8px !important;
+  padding: 14px 4px !important;
+  align-items: center !important;
+}
+
+#dailyForecast .forecast-item .dia {
+  font-size: 14px !important;
+  text-transform: capitalize; /* Deixa "Quinta-Feira", "Sábado", etc. com inicial maiúscula */
+}
+
+#dailyForecast .forecast-item .icone {
+  font-size: 26px !important;
+}
+
+#dailyForecast .forecast-item .desc {
+  font-size: 14px !important;
+  color: #ddd !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#dailyForecast .forecast-item .chuva {
+  grid-column: 1 / 3 !important; /* Coloca "☔ 100%" alinhado logo abaixo do dia/ícone */
+  text-align: center !important;
+  font-size: 12px !important;
+  color: #9ecbff !important;
+}
+
+#dailyForecast .forecast-item .temp {
+  font-size: 15px !important;
+}
+
