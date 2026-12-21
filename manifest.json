@@ -1,0 +1,15 @@
+{
+  "name": "LUGELA WEATHER",
+  "short_name": "Lugela",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a2a3a",
+  "theme_color": "#0f3a4d",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1163/1163661.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
