@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUGELA WEATHER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-header">
+    <div class="brand">
+      <span class="brand-icon">☀️</span>
+      <div>
+        <h1>LUGELA</h1>
+        <p>WEATHER</p>
+      </div>
+    </div>
+    <button id="unitBtn">°C</button>
+  </header>
+
+  <main class="main-container">
+    <section class="hero">
+      <p class="eyebrow">◐ PREVISÃO METEOROLÓGICA EM TEMPO REAL</p>
+      <h2>O tempo, <span>em qualquer lugar.</span></h2>
+      <p>Consulte Lugela, descubra o clima de outras cidades e prepare melhor o seu dia.</p>
+      <div class="search-box">
+        <input id="cityInput" type="text" placeholder="Pesquisar cidade ou localidade...">
+        <button id="searchBtn">Pesquisar</button>
+      </div>
+      <div class="location-actions">
+        <button id="lugelaBtn">Voltar a Lugela</button>
+        <button id="locationBtn">Usar a minha localização</button>
+      </div>
+      <p id="updateTime">Previsão atualizada · --:--</p>
+    </section>
+
+    <section class="weather-card">
+      <div class="location-title">
+        <h2 id="cityName">Lugela, Zambézia, Moçambique</h2>
+        <p id="currentDate">A carregar data...</p>
+      </div>
+      <div class="current-weather">
+        <span id="weatherIcon">🌦️</span>
+        <div>
+          <h1 id="temperature">--°C</h1>
+          <p id="weatherDescription">A carregar...</p>
+          <p id="feelsLike">Sensação térmica --°C</p>
+        </div>
+      </div>
+      <div class="min-max">
+        <p>Máx. <strong id="maxTemp">--°C</strong></p>
+        <p>Mín. <strong id="minTemp">--°C</strong></p>
+      </div>
+      <div class="weather-details">
+        <div class="weather-detail"><span>💧</span><div><p>Humidade</p><h3 id="humidity">--%</h3></div></div>
+        <div class="weather-detail"><span>🌬️</span><div><p>Vento</p><h3 id="wind">-- km/h</h3></div></div>
+        <div class="weather-detail"><span>☔</span><div><p>Prob. de chuva</p><h3 id="rain">--%</h3></div></div>
+        <div class="weather-detail"><span>☀️</span><div><p>Índice UV</p><h3 id="uvIndex">--</h3></div></div>
+      </div>
+    </section>
+
+    <section class="forecast-section">
+      <p class="eyebrow">PRÓXIMAS HORAS</p>
+      <h2>Previsão por hora</h2>
+      <div id="hourlyForecast">A carregar...</div>
+    </section>
+
+    <section class="forecast-section">
+      <p class="eyebrow">PLANEIE A SUA SEMANA</p>
+      <h2>Próximos 7 dias</h2>
+      <p style="font-size:14px;color:#aaa">Previsão diária</p>
+      <div id="dailyForecast">A carregar...</div>
+    </section>
+
+    <section class="sun-card">
+      <p class="eyebrow">SOL</p>
+      <h2>☀️ Nascer e pôr do sol</h2>
+      <div class="sun-times">
+        <div><p>Nascer do sol</p><h3 id="sunrise">--:--</h3></div>
+        <div><p>Pôr do sol</p><h3 id="sunset">--:--</h3></div>
+      </div>
+    </section>
+
+    <section class="usar-card">
+      <p class="eyebrow">O QUE USAR HOJE?</p>
+      <h2>🎒 O que as pessoas podem usar?</h2>
+      <p id="usarTitulo">A carregar...</p>
+      <div id="oQueUsar"></div>
+    </section>
+
+    <section class="advice-card">
+      <p class="eyebrow">CONSELHOS INTELIGENTES</p>
+      <h2>👕 Como se preparar?</h2>
+      <div id="weatherAdvice">Os conselhos aparecerão depois de recebermos os dados.</div>
+    </section>
+
+    <section class="information-card">
+      <p class="eyebrow">INFORMAÇÃO</p>
+      <h2>🌍 Sobre esta previsão</h2>
+      <p>Os dados são fornecidos pela Open-Meteo. As previsões são estimativas e podem mudar. Em situações de perigo, siga os avisos oficiais.</p>
+    </section>
+
+    <section class="information-card">
+      <p class="eyebrow">O NOSSO PROJETO</p>
+      <h2>Tecnologia ao serviço da comunidade.</h2>
+      <p>Uma aplicação educativa para apoiar estudantes, famílias e agricultores com informação meteorológica acessível.</p>
+    </section>
+
+    <!-- Agora dentro do main-container para alinhar com os outros cartões -->
+    <footer class="footer-card">
+      <div class="creator-avatar">AAJ</div>
+      <div class="footer-texto">
+        <p class="criado-por">CRIADO POR</p>
+        <h3>Atencio Amílcar Joaquim</h3>
+        <p>🌦️ LUGELA WEATHER · © 2026</p>
+        <p>📅 Criado em 14/12/2026</p>
+        <p>Dados: Open-Meteo</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
