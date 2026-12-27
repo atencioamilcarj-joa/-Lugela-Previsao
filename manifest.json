@@ -4,8 +4,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#020617",
-  "theme_color": "#0ea5e9",
+  "background_color": "#16202e",
+  "theme_color": "#16202e",
   "icons": [
     {
       "src": "IMG-20261227-WA0014.jpg",
